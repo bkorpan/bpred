@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: bpred
+abstract: >-
+  Bayesian polygenic score (PGS) training from GWAS summary statistics with
+  automatic inference of the genetic architecture (heritability, polygenicity,
+  and MAF-dependent effect-size scaling). Includes a single-trait model and two
+  two-trait extensions (a shared model and a directed model) that borrow
+  strength across genetically correlated traits.
+type: software
+authors:
+  - family-names: Korpan
+    given-names: Ben
+    email: benkorpan@gmail.com
+repository-code: "https://github.com/bkorpan/bpred"
+url: "https://github.com/bkorpan/bpred"
+license: MIT
+keywords:
+  - polygenic score
+  - GWAS
+  - Bayesian inference
+  - genetic architecture
+  - Gibbs sampler
+  - LDpred2

@@ -1,0 +1,7 @@
+{
+  "working_dir": "working_dir",
+  "ld_dir": "working_dir/ld",
+  "gwas_dir": "working_dir/gwases",
+  "mtag_path": "mtag/mtag.py",
+  "mtag_python": "python"
+}

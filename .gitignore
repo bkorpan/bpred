@@ -1,0 +1,17 @@
+__pycache__/
+working_dir/
+output_dir/
+writeup/
+plots/
+PGSes/
+config.json
+
+# external MTAG checkout (default dest of bpred/external/setup_mtag.py)
+mtag/
+
+# local environment / editor / tooling
+.venv/
+.idea/
+.vscode/
+.claude/
+.mcp.json

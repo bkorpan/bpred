@@ -1,0 +1,10 @@
+gdown
+huggingface_hub
+matplotlib
+numba
+numpy
+pandas
+pyarrow
+pytest
+scipy
+threadpoolctl

@@ -1,0 +1,23 @@
+# Conda environment for the MTAG baseline (bpred/external/mtag.py).
+#
+# MTAG (https://github.com/JonJala/mtag) is a Python 2.7 tool, so it needs its
+# own interpreter. These versions are pinned to a combination verified to run
+# MTAG; --override-channels keeps the solve on conda-forge only (the Anaconda
+# default channels now require accepting their Terms of Service).
+#
+# Create the env, then point config.json at it:
+#   conda env create -f bpred/external/mtag-environment.yml
+#   git clone https://github.com/JonJala/mtag.git mtag
+#   # in config.json:
+#   #   "mtag_path":   "<path to>/mtag/mtag.py"
+#   #   "mtag_python": "$(conda run -n mtag which python)"
+name: mtag
+channels:
+  - conda-forge
+dependencies:
+  - python=2.7.15
+  - numpy=1.16.5
+  - scipy=1.2.1
+  - pandas=0.24.2
+  - bitarray
+  - joblib
